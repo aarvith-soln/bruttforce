@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-cream text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid #0A2B28; outline-offset: 2px; }
+
+@layer components {
+  .glass { @apply bg-white/55 backdrop-blur-xl border border-white/70 shadow-glass rounded-2xl; }
+  .glass-dark { @apply bg-teal/90 backdrop-blur-xl border border-white/10 shadow-glass rounded-2xl text-cream; }
+  .btn-coral { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-coral px-4 py-2 text-sm font-semibold text-ink hover:brightness-95; }
+  .btn-quiet { @apply inline-flex items-center justify-center rounded-lg border border-teal/30 bg-white/50 px-3 py-1.5 text-sm font-medium text-teal hover:bg-white/80; }
+}
+/* Browsers without backdrop-filter get a solid, readable surface */
+@supports not (backdrop-filter: blur(1px)) {
+  .glass { background: rgba(255, 255, 255, 0.92); }
+  .glass-dark { background: #0E4F4A; }
+}

@@ -1,0 +1,28 @@
+{
+  "app": { "name": "BRUTTFORCE", "by": "by Aarvith" },
+  "role": { "siteManager": "Site Manager", "supervisor": "Supervisor" },
+  "nav": {
+    "dashboard": "Dashboard", "qrScanner": "QR Scanner", "myWorkers": "My Workers", "attendance": "Attendance",
+    "tasks": "Tasks", "transport": "Transport & Shift", "reports": "Reports", "workers": "Workers",
+    "missingScans": "Missing scans", "leave": "Leave requests", "notifications": "Notifications", "profile": "Profile"
+  },
+  "kpi": { "assigned": "Assigned workers", "present": "Present today", "absent": "Absent today" },
+  "sm": {
+    "title": "Site dashboard", "openScanner": "Open QR scanner", "pendingCheckouts": "Pending check-outs",
+    "activeTasks": "Active tasks", "recentScans": "Recent scans", "notifications": "Site notifications",
+    "n1": "Admin: safety briefing at 08:30", "n2": "Task T-114 due tomorrow",
+    "n3": "3 check-outs still open from yesterday", "n4": "Transport route 3 delayed 10 min"
+  },
+  "sup": {
+    "title": "Supervisor dashboard", "missingScans": "Missing scans", "pendingLeave": "Pending leave", "alerts": "Alerts",
+    "missingList": "Workers without a scan", "leaveList": "Leave requests waiting", "review": "Review"
+  },
+  "table": { "time": "Time", "worker": "Worker", "event": "Event", "status": "Status" },
+  "event": { "checkIn": "Check-in", "checkOut": "Check-out" },
+  "status": { "done": "Done", "rejected": "Rejected", "pending": "Pending", "late": "Late", "absent": "Absent" },
+  "leaveType": { "annual": "Annual leave", "medical": "Medical leave" },
+  "common": {
+    "site": "Site", "language": "Language", "menu": "Menu", "close": "Close",
+    "demo": "Sample data. Connect the API to show live numbers."
+  }
+}
